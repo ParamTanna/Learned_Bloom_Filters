@@ -3,8 +3,8 @@
 CS328 (Data Science) course project under Prof. Anirban Dasgupta, IIT Gandhinagar.
 
 **Update, Nov 2026:** I'm now extending this to payments with Heet Panchal, as MuleSieve: screening
-a payee against flagged mule accounts at payment time without exposing the list. Design note in
-[`mulesieve/DESIGN.md`](mulesieve/DESIGN.md).
+a payee against flagged mule accounts at payment time without exposing the list. That work now
+continues in its own repository: [ParamTanna/MuleSieve](https://github.com/ParamTanna/MuleSieve).
 
 A Bloom filter is one of those data structures that feels like cheating: it tells you whether
 something is in a set using a tiny fraction of the memory it would take to actually store the set,
@@ -123,7 +123,7 @@ download the dataset themselves on first run):
 03_learned_oracle.ipynb         features, oracle training, AUC, score separation
 04_learned_filters.ipynb        LBF / Sandwiched / PLBF + the real zero-FN/FPR check
 05_results_and_ablation.ipynb   combined frontier + the random-key ablation
-mulesieve/DESIGN.md             design note for the payments extension (in progress)
+mulesieve/DESIGN.md             first design note for MuleSieve (Nov 2026; current version in the MuleSieve repo)
 figures/  results/              exported plots and CSVs
 ```
 

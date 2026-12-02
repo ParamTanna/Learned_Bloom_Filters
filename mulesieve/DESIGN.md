@@ -1,5 +1,7 @@
 # MuleSieve: design note
 
+> This is the first version of the note, from November 2026. The current version, with code and measurements, is at [ParamTanna/MuleSieve](https://github.com/ParamTanna/MuleSieve).
+
 *Param Tanna and Heet Panchal, IIT Gandhinagar. Working draft, November 2026.*
 
 This note explains how the learned Bloom filter work in this repository is being extended to a
